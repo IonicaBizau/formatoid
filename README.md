@@ -44,7 +44,8 @@ console.log(formatoid(d, "dddd, MMMM, D, YYYY h:m A"));
 
 ## :memo: Documentation
 
-### `formatoid(i, f)`
+### `formatoid(i, f)` <sup><small><kbd>function</kbd></small></sup>
+
 Formats the date into a given format.
 
 Usable format fields:
